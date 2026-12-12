@@ -169,13 +169,14 @@ body.nav-menu-open { overflow:hidden; }
 }
 .project .tech-stack {
   --tile:38px;
-  --step:29px;
+  --step:var(--tile);
   --inset:8px;
-  --shift:3px;
+  --shift:0px;
+  gap:8px;
   margin:auto 0 36px;
-  padding-inline:3px;
+  padding:0;
 }
-.project .tech-stack img { border-radius:10px; }
+.project .tech-stack img { border-radius:10px; transform:none; }
 .project .tech-stack span { top:calc(100% + 7px); }
 /* Keep the hit areas stationary while the overlapping tiles lift. */
 .tech-stack li {
