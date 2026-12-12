@@ -8,7 +8,7 @@ The grid uses local assets. These links are for checking replacements, not runti
 - [.NET MAUI](https://www.nuget.org/packages/Microsoft.Maui.Controls/11.0.20), [ML.NET](https://www.nuget.org/packages/Microsoft.ML/6.0.0) and [MediatR](https://www.nuget.org/packages/MediatR/15.0.0): NuGet package icons.
 - [AWS Toolkit](https://github.com/aws/aws-toolkit-vscode/blob/HEAD/packages/core/resources/marketplace/aws-icon-256x256.png), [Redis](https://redis.io/icon.png), [Scalar](https://github.com/scalar/scalar/blob/main/documentation/assets/brand/scalar-logomark-light.svg) and [n8n](https://guidelines.n8n.design/brand/n8n-symbol.svg).
 
-SignalR is a text label. The [ASP.NET Core SignalR client](https://www.nuget.org/packages/Microsoft.AspNetCore.SignalR.Client) uses the same .NET icon as ASP.NET Core. The old GitHub avatar is illegible at tile size.
+SignalR uses the portfolio owner's supplied blue mark (`signalr-blue.png`) in Skills and Selected builds.
 
 ## Community vectors
 
