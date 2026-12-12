@@ -188,28 +188,57 @@ body.nav-menu-open { overflow:hidden; }
 .venture__desc { margin:0 0 14px; font-size:.9rem; color:var(--slate); line-height:1.55; }
 .venture__tech {
   display:flex;
-  align-items:flex-start;
-  gap:clamp(5px, 1.5vw, 10px);
   list-style:none;
-  margin:2px 0 38px;
-  padding:0;
+  margin:10px 0 42px;
+  padding:0 5px;
 }
+/* Keep the hit areas stationary while the overlapping tiles lift. */
 .venture__tech li {
+  --tilt:0deg;
+  --offset:-4px;
   position:relative;
   display:grid;
   place-items:center;
-  width:42px;
-  min-width:0;
-  aspect-ratio:1;
-  border:1px solid var(--border);
-  border-radius:10px;
-  background:var(--surface);
+  width:36px;
+  height:50px;
   cursor:help;
 }
-.venture__tech img { width:60%; height:60%; object-fit:contain; }
+.venture__tech li:nth-child(2) { --tilt:-9deg; --offset:-1px; }
+.venture__tech li:nth-child(3) { --tilt:-3deg; }
+.venture__tech li:nth-last-child(3) { --tilt:3deg; }
+.venture__tech li:nth-last-child(2) { --tilt:9deg; --offset:-1px; }
+.venture__tech li:first-child { --tilt:-16deg; --offset:6px; }
+.venture__tech li:last-child { --tilt:16deg; --offset:6px; width:50px; }
+.venture__tech li:nth-child(2):where(:nth-last-child(2)) { --tilt:0deg; --offset:0px; }
+.venture__tech img {
+  position:absolute;
+  left:0;
+  width:50px;
+  max-width:none;
+  height:50px;
+  padding:12px 16px 12px 8px;
+  object-fit:contain;
+  border:1px solid var(--border);
+  border-radius:14px;
+  background:var(--surface-2);
+  box-shadow:0 8px 14px -5px rgba(20,23,28,.15), 0 2px 4px rgba(20,23,28,.03);
+  transform:translateY(var(--offset)) rotate(var(--tilt));
+  transition:transform .26s cubic-bezier(.22,.8,.3,1), padding .2s ease, box-shadow .26s ease;
+  pointer-events:none;
+}
+.venture__tech li:last-child img { padding:12px; }
+.venture__tech li:focus-visible { outline:none; }
+.venture__tech li:focus-visible img { outline:2px solid var(--accent); outline-offset:2px; }
+.venture__tech li:hover img,
+.venture__tech:not(:has(li:hover)) li:focus img {
+  z-index:1;
+  padding:12px;
+  transform:translateY(-10px);
+  box-shadow:0 10px 18px -5px rgba(20,23,28,.22);
+}
 .venture__tech span {
   position:absolute;
-  top:calc(100% + 6px);
+  top:calc(100% + 10px);
   padding:5px 9px;
   background:var(--ink);
   color:white;
