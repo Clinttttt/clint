@@ -266,6 +266,8 @@
   /* ---------- Selected builds pagination ---------- */
   const projectGrid = document.getElementById('projectGrid');
   const projectCards = projectGrid ? Array.from(projectGrid.querySelectorAll('.project')) : [];
+  const projectsPerPage = 6;
+  const projectPageCount = Math.ceil(projectCards.length / projectsPerPage);
   const projectPrev = document.getElementById('projectPrev');
   const projectNext = document.getElementById('projectNext');
   const projectPageStatus = document.getElementById('projectPageStatus');
@@ -274,18 +276,18 @@
 
   const renderProjectPage = (page) => {
     projectPage = page;
-    projectCards.forEach((card) => {
-      const cardPage = Number(card.dataset.projectPage || 1);
-      card.hidden = cardPage !== page;
-      if (cardPage === page) card.classList.add('is-visible');
+    const start = (page - 1) * projectsPerPage;
+    projectCards.forEach((card, index) => {
+      card.hidden = index < start || index >= start + projectsPerPage;
+      if (!card.hidden) card.classList.add('is-visible');
     });
-    if (projectPageStatus) projectPageStatus.textContent = `0${page} / 02`;
+    if (projectPageStatus) projectPageStatus.textContent = `${String(page).padStart(2, '0')} / ${String(projectPageCount).padStart(2, '0')}`;
     if (projectPrev) projectPrev.disabled = page === 1;
-    if (projectNext) projectNext.disabled = page === 2;
+    if (projectNext) projectNext.disabled = page === projectPageCount;
   };
 
   const changeProjectPage = (page) => {
-    if (!projectGrid || page === projectPage || page < 1 || page > 2) return;
+    if (!projectGrid || page === projectPage || page < 1 || page > projectPageCount) return;
     window.clearTimeout(projectPageTimer);
     if (prefersReduced) { renderProjectPage(page); return; }
     projectGrid.classList.add('is-switching');
