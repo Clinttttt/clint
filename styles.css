@@ -152,11 +152,8 @@ body.nav-menu-open { overflow:hidden; }
 .project__value { margin:0 0 16px; font-size:.92rem; color:var(--slate); min-height:4.4em; }
 .project__actions { padding-top:14px; border-top:1px solid var(--border); }
 .project__meta { font-family:var(--mono); font-size:.72rem; color:var(--muted); letter-spacing:.03em; }
-.pills { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
-.pills li { font-family:var(--mono); font-size:.75rem; color:var(--slate); background:var(--surface-2); border:1px solid var(--border); padding:5px 11px; border-radius:999px; }
-.pills li em { color:var(--faint); font-style:normal; }
 
-/* Technology icons shared by projects and ventures */
+/* Technology icons */
 .tech-stack {
   --tile:50px;
   --step:36px;
@@ -167,16 +164,17 @@ body.nav-menu-open { overflow:hidden; }
   margin:10px 0 42px;
   padding:0 5px;
 }
-.project .tech-stack {
+:is(.project, .lane) .tech-stack {
   --tile:38px;
   --step:var(--tile);
   --inset:8px;
   --shift:0px;
   gap:8px;
-  margin:auto 0 36px;
+  margin:0;
   padding:0;
 }
-.project .tech-stack img { border-radius:10px; transform:none; }
+:is(.project, .lane) .tech-stack img { border-radius:10px; transform:none; }
+.project .tech-stack { margin:auto 0 36px; }
 .project .tech-stack span { top:calc(100% + 7px); }
 /* Keep the hit areas stationary while the overlapping tiles lift. */
 .tech-stack li {
@@ -292,6 +290,9 @@ body.nav-menu-open { overflow:hidden; }
 .lane__head em { font-family:var(--mono); font-style:normal; font-size:.68rem; color:var(--faint); width:100%; }
 .lane__dot { position:absolute; left:-26px; width:14px; height:14px; border-radius:50%; background:var(--surface); border:3px solid var(--accent); box-shadow:0 0 0 4px var(--surface-2); }
 .lane:hover .lane__dot { background:var(--accent); }
+.lane:is(:hover, :focus-within) { z-index:1; }
+.lane .tech-stack { flex-wrap:wrap; }
+.lane .tech-stack span { top:auto; bottom:calc(100% + 14px); z-index:2; }
 
 /* ===================== CERTIFICATE GALLERY ===================== */
 .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr)); gap:16px; }
@@ -387,6 +388,9 @@ body.nav-menu-open { overflow:hidden; }
   .project-pagination__status { min-width:42px; font-size:.66rem; }
 }
 @media (max-width:480px) {
+  .lane .tech-stack { gap:6px; }
+  .lane .tech-stack:has(li:nth-child(8)) { max-width:176px; }
+  .lane .tech-stack li:nth-child(5) span { left:0; right:auto; }
   .container { padding-inline:18px; }
   .hero__avatar { width:150px; height:150px; }
   .about__stats { grid-template-columns:1fr 1fr; }
