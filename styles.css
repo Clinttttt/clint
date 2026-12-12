@@ -186,7 +186,44 @@ body.nav-menu-open { overflow:hidden; }
 .venture__head h3 { font-size:1.25rem; font-weight:800; letter-spacing:-0.02em; }
 .venture__tagline { margin:0 0 9px; font-family:var(--mono); font-size:.8rem; color:var(--accent-ink); }
 .venture__desc { margin:0 0 14px; font-size:.9rem; color:var(--slate); line-height:1.55; }
-.venture .pills--tag { margin:0 0 16px; }
+.venture__tech {
+  display:flex;
+  align-items:flex-start;
+  gap:clamp(5px, 1.5vw, 10px);
+  list-style:none;
+  margin:2px 0 38px;
+  padding:0;
+}
+.venture__tech li {
+  position:relative;
+  display:grid;
+  place-items:center;
+  width:42px;
+  min-width:0;
+  aspect-ratio:1;
+  border:1px solid var(--border);
+  border-radius:10px;
+  background:var(--surface);
+  cursor:help;
+}
+.venture__tech img { width:60%; height:60%; object-fit:contain; }
+.venture__tech span {
+  position:absolute;
+  top:calc(100% + 6px);
+  padding:5px 9px;
+  background:var(--ink);
+  color:white;
+  font:500 .72rem/1.4 var(--mono);
+  white-space:nowrap;
+  border-radius:6px;
+  pointer-events:none;
+  opacity:0;
+  transition:opacity .15s ease;
+}
+.venture__tech li:first-child span { left:0; }
+.venture__tech li:nth-child(n+5) span { right:0; }
+.venture__tech li:hover span,
+.venture__tech:not(:has(li:hover)) li:focus span { opacity:1; }
 .venture__foot { display:flex; align-items:center; gap:16px; flex-wrap:wrap; margin-top:auto; }
 .venture__foot .btn svg { width:16px; height:16px; }
 .venture__cat { font-family:var(--mono); font-size:.7rem; color:var(--faint); letter-spacing:.04em; }
