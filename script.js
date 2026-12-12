@@ -262,7 +262,6 @@
   };
   stagger('#projectGrid');
   stagger('.gallery');
-  stagger('.skillmap');
 
   /* ---------- Selected builds pagination ---------- */
   const projectGrid = document.getElementById('projectGrid');

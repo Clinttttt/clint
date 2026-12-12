@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=12" />
+  <link rel="stylesheet" href="styles.css?v=16" />
   <link rel="stylesheet" href="spinner-showcase.css?v=14" />
 </head>
 <body>
@@ -462,72 +462,29 @@
           <h2 id="range-title">Tools I use across projects</h2>
         </header>
 
-        <div class="skillmap reveal">
-          <div class="lane">
-            <div class="lane__head"><span class="lane__dot" aria-hidden="true"></span><h3>.NET foundation</h3></div>
-            <ul class="tech-stack">
-              <li tabindex="0"><img src="assets/images/technologies/csharp.svg" alt="" /><span>C#</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/dotnetcore.svg" alt="" /><span>ASP.NET Core</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/dotnet.svg" alt="" /><span>MVC</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/web-api.svg" alt="" /><span>Web API</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/rest.svg" alt="" /><span>REST</span></li>
-            </ul>
-          </div>
-          <div class="lane">
-            <div class="lane__head"><span class="lane__dot" aria-hidden="true"></span><h3>Architecture patterns</h3><em>used when useful</em></div>
-            <ul class="tech-stack">
-              <li tabindex="0"><img src="assets/images/technologies/clean-architecture.svg" alt="" /><span>Clean Architecture</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/cqrs.svg" alt="" /><span>CQRS</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/mediatr.png" alt="" /><span>MediatR</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/vertical-slice.svg" alt="" /><span>Vertical Slice</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/ddd.svg" alt="" /><span>DDD</span></li>
-            </ul>
-          </div>
-          <div class="lane">
-            <div class="lane__head"><span class="lane__dot" aria-hidden="true"></span><h3>Data</h3></div>
-            <ul class="tech-stack">
-              <li tabindex="0"><img src="assets/images/technologies/microsoftsqlserver.svg" alt="" /><span>SQL Server</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/postgresql.svg" alt="" /><span>PostgreSQL</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/entityframeworkcore.svg" alt="" /><span>EF Migrations</span></li>
-            </ul>
-          </div>
-          <div class="lane">
-            <div class="lane__head"><span class="lane__dot" aria-hidden="true"></span><h3>Frontend</h3></div>
-            <ul class="tech-stack">
-              <li tabindex="0"><img src="assets/images/technologies/react.svg" alt="" /><span>React</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/blazor.svg" alt="" /><span>Blazor</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/bootstrap.svg" alt="" /><span>Bootstrap</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/tailwindcss.svg" alt="" /><span>Tailwind CSS</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/html5.svg" alt="" /><span>HTML</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/css3.svg" alt="" /><span>CSS</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/maui.svg" alt="" /><span>MAUI Hybrid</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/angular.svg" alt="" /><span>Angular (learning)</span></li>
-            </ul>
-          </div>
-          <div class="lane">
-            <div class="lane__head"><span class="lane__dot" aria-hidden="true"></span><h3>Auth &amp; docs</h3></div>
-            <ul class="tech-stack">
-              <li tabindex="0"><img src="assets/images/technologies/jwt.svg" alt="" /><span>JWT</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/rbac.svg" alt="" /><span>RBAC</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/validation.svg" alt="" /><span>Validation</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/swagger.svg" alt="" /><span>Swagger / OpenAPI</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/scalar.svg" alt="" /><span>Scalar</span></li>
-            </ul>
-          </div>
-          <div class="lane">
-            <div class="lane__head"><span class="lane__dot" aria-hidden="true"></span><h3>AI, automation &amp; tooling</h3></div>
-            <ul class="tech-stack">
-              <li tabindex="0"><img src="assets/images/technologies/mlnet.png" alt="" /><span>ML.NET</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/ollama.svg" alt="" /><span>Ollama</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/n8n.svg" alt="" /><span>n8n</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/redis.svg" alt="" /><span>Redis</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/signalr.svg" alt="" /><span>SignalR</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/azure.svg" alt="" /><span>Azure</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/git.svg" alt="" /><span>Git</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/github.svg" alt="" /><span>GitHub</span></li>
-            </ul>
-          </div>
-        </div>
+        <ul class="skillmap tech-stack reveal" aria-labelledby="range-title">
+          <li tabindex="0"><img src="assets/images/technologies/dotnet.svg" alt="" /><span>ASP.NET Core</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/blazor.svg" alt="" /><span>Blazor</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/maui.png" alt="" /><span>.NET MAUI</span></li>
+          <li tabindex="0"><b aria-hidden="true">SignalR</b><span>ASP.NET Core SignalR</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/mediatr.png" alt="" /><span>MediatR</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/microsoftsqlserver.svg" alt="" /><span>SQL Server</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/postgresql.svg" alt="" /><span>PostgreSQL</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/redis-current.png" alt="" /><span>Redis</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/swagger.svg" alt="" /><span>Swagger</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/scalar.svg" alt="" /><span>Scalar</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/react.svg" alt="" /><span>React</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/angular.svg" alt="" /><span>Angular (learning)</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/bootstrap.svg" alt="" /><span>Bootstrap</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/tailwindcss.svg" alt="" /><span>Tailwind CSS</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/mlnet.png" alt="" /><span>ML.NET</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/ollama.svg" alt="" /><span>Ollama</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/git.svg" alt="" /><span>Git</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/github.svg" alt="" /><span>GitHub</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/n8n.svg" alt="" /><span>n8n</span></li>
+          <li tabindex="0"><img src="assets/images/technologies/azure.svg" alt="" /><span>Microsoft Azure</span></li>
+          <li tabindex="0"><img class="aws-logo" src="assets/images/technologies/aws.png" alt="" /><span>AWS</span></li>
+        </ul>
       </div>
     </section>
 
@@ -786,7 +743,7 @@
     </section>
   </div>
 
-  <script src="script.js?v=7"></script>
+  <script src="script.js?v=8"></script>
   <script src="spinner-showcase.js"></script>
 </body>
 </html>
