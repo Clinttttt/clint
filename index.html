@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=17" />
+  <link rel="stylesheet" href="styles.css?v=18" />
   <link rel="stylesheet" href="spinner-showcase.css?v=14" />
 </head>
 <body>
@@ -136,24 +136,23 @@
           </div>
           <nav class="project-pagination" aria-label="Selected build pages">
             <a class="project-pagination__all" href="https://github.com/Clinttttt?tab=repositories" target="_blank" rel="noopener">All repositories <span aria-hidden="true">&nearr;</span></a>
-            <span class="project-pagination__status" id="projectPageStatus" aria-live="polite">01 / 03</span>
+            <span class="project-pagination__status" id="projectPageStatus" aria-live="polite">01 / 04</span>
             <button class="project-pagination__button" id="projectPrev" type="button" aria-label="Show previous project page" disabled>Prev</button>
             <button class="project-pagination__button" id="projectNext" type="button" aria-label="Show next project page">Next</button>
           </nav>
         </header>
 
         <div class="projects" id="projectGrid">
-          <article class="project project--feature reveal" data-tags="dotnet">
-            <div class="project__heading"><h3>Blog Platform</h3><time class="project__date" datetime="2025-12">Dec 2025</time></div>
-            <p class="project__value">A publishing platform with structured content workflows, real-time updates, and a maintainable CQRS architecture.</p>
+          <article class="project project--feature reveal" data-tags="fullstack dotnet">
+            <div class="project__heading"><h3>StallTrack</h3><time class="project__date" datetime="2026-03">Mar 2026</time></div>
+            <p class="project__value">A municipal revenue platform that connects billing, field collections, and financial reporting.</p>
             <ul class="tech-stack" aria-label="Technologies">
-              <li tabindex="0"><img src="assets/images/technologies/blazor.svg" alt="" /><span>Blazor</span></li>
               <li tabindex="0"><img src="assets/images/technologies/dotnetcore.svg" alt="" /><span>ASP.NET Core</span></li>
-              <li tabindex="0"><img src="assets/images/technologies/mediatr.png" alt="" /><span>MediatR</span></li>
-              <li tabindex="0"><picture class="signalr-mark"><img src="assets/images/technologies/signalr-blue.png" alt="" /></picture><span>SignalR</span></li>
+              <li tabindex="0"><img src="assets/images/technologies/blazor.svg" alt="" /><span>Blazor</span></li>
+              <li tabindex="0"><img src="assets/images/technologies/maui.png" alt="" /><span>.NET MAUI</span></li>
               <li tabindex="0"><img src="assets/images/technologies/postgresql.svg" alt="" /><span>PostgreSQL</span></li>
             </ul>
-            <div class="project__actions"><a class="link-arrow" href="https://github.com/Clinttttt/Blog" target="_blank" rel="noopener">View code &rarr;</a></div>
+            <div class="project__actions"><span class="project__meta">Private</span></div>
           </article>
 
           <article class="project project--feature reveal" data-tags="dotnet">
@@ -216,6 +215,19 @@
             <div class="project__actions"><a class="link-arrow" href="https://github.com/Clinttttt/Calametra-Pilipinas" target="_blank" rel="noopener">View code &rarr;</a></div>
           </article>
 
+          <article class="project reveal" data-tags="dotnet" hidden>
+            <div class="project__heading"><h3>Blog Platform</h3><time class="project__date" datetime="2025-12">Dec 2025</time></div>
+            <p class="project__value">A publishing platform with structured content workflows, real-time updates, and a maintainable CQRS architecture.</p>
+            <ul class="tech-stack" aria-label="Technologies">
+              <li tabindex="0"><img src="assets/images/technologies/blazor.svg" alt="" /><span>Blazor</span></li>
+              <li tabindex="0"><img src="assets/images/technologies/dotnetcore.svg" alt="" /><span>ASP.NET Core</span></li>
+              <li tabindex="0"><img src="assets/images/technologies/mediatr.png" alt="" /><span>MediatR</span></li>
+              <li tabindex="0"><picture class="signalr-mark"><img src="assets/images/technologies/signalr-blue.png" alt="" /></picture><span>SignalR</span></li>
+              <li tabindex="0"><img src="assets/images/technologies/postgresql.svg" alt="" /><span>PostgreSQL</span></li>
+            </ul>
+            <div class="project__actions"><a class="link-arrow" href="https://github.com/Clinttttt/Blog" target="_blank" rel="noopener">View code &rarr;</a></div>
+          </article>
+
           <article class="project reveal" data-tags="fullstack" hidden>
             <div class="project__heading"><h3>Atlas</h3><time class="project__date" datetime="2026-12">Dec 2026</time></div>
             <p class="project__value">Map Philippine crop production. Rank regions by harvest volume. Track changes year by year.</p>
@@ -229,7 +241,7 @@
           </article>
 
           <article class="project reveal" data-tags="fullstack" hidden>
-            <div class="project__heading"><h3>HealthPH</h3><time class="project__date" datetime="2026-12">Dec 2026</time></div>
+            <div class="project__heading"><h3>Health PH</h3><time class="project__date" datetime="2026-12">Dec 2026</time></div>
             <p class="project__value">Explore Philippine health data. Compare hospital bed capacity. Track mortality by region.</p>
             <ul class="tech-stack" aria-label="Technologies">
               <li tabindex="0"><img src="assets/images/technologies/nextjs.svg" alt="" /><span>Next.js</span></li>
@@ -265,7 +277,7 @@
           </article>
 
           <article class="project reveal" data-tags="fullstack dotnet" hidden>
-            <div class="project__heading"><h3>ComposeLab</h3><time class="project__date" datetime="2026-09">Sep 2026</time></div>
+            <div class="project__heading"><h3>Compose Lab</h3><time class="project__date" datetime="2026-09">Sep 2026</time></div>
             <p class="project__value">Design a Docker stack. Generate its Compose file. Simulate startup to catch network errors.</p>
             <ul class="tech-stack" aria-label="Technologies">
               <li tabindex="0"><img src="assets/images/technologies/dotnetcore.svg" alt="" /><span>ASP.NET Core</span></li>
@@ -373,40 +385,40 @@
 
         <div class="ventures">
 
-          <!-- StallTrack -->
-          <article class="venture reveal">
+          <!-- Klynt -->
+          <article class="venture venture--klynt reveal">
             <div class="venture__body">
               <div class="venture__head">
                 <span class="venture__logo">
-                  <img src="assets/images/ventures/stalltrack-logo.png" alt="StallTrack logo" width="46" height="46" loading="lazy" />
+                  <img src="assets/images/ventures/klynt-logo.svg" alt="Klynt logo" width="46" height="46" loading="lazy" />
                 </span>
                 <div>
-                  <span class="venture__status"><span class="venture__dot" aria-hidden="true"></span> Live &middot; Serving an LGU</span>
-                  <h3>StallTrack</h3>
+                  <span class="venture__status"><span class="venture__dot" aria-hidden="true"></span> Shipped &middot; Open source</span>
+                  <h3>Klynt</h3>
                 </div>
               </div>
-              <p class="venture__tagline">GovTech for public-market &amp; facility collections.</p>
-              <p class="venture__desc">Replaces an LGU revenue office's manual, paper-based collection with a single source of truth &mdash; tracking stalls, payments, and delinquency across 8 facilities, enabling field collection and online payments, and producing reliable month-end reports staff can trust.</p>
+              <p class="venture__tagline">Set your standards once.</p>
+              <p class="venture__desc">Klynt carries your project rules into each AI coding session so agents know what to verify and why.</p>
               <ul class="tech-stack" aria-label="Technologies">
-                <li tabindex="0"><img src="assets/images/technologies/dotnetcore.svg" alt="" /><span>ASP.NET Core</span></li>
-                <li tabindex="0"><img src="assets/images/technologies/blazor.svg" alt="" /><span>Blazor</span></li>
-                <li tabindex="0"><img src="assets/images/technologies/maui.svg" alt="" /><span>.NET MAUI</span></li>
-                <li tabindex="0"><img src="assets/images/technologies/postgresql.svg" alt="" /><span>PostgreSQL</span></li>
-                <li tabindex="0"><img src="assets/images/technologies/clean-architecture.svg" alt="" /><span>Clean Architecture</span></li>
-                <li tabindex="0"><img src="assets/images/technologies/cqrs.svg" alt="" /><span>CQRS</span></li>
+                <li tabindex="0"><img src="assets/images/technologies/javascript.svg" alt="" /><span>JavaScript</span></li>
+                <li tabindex="0"><img src="assets/images/technologies/git.svg" alt="" /><span>Git</span></li>
+                <li tabindex="0"><img src="assets/images/technologies/dotnet.svg" alt="" /><span>.NET 10</span></li>
+                <li tabindex="0"><img src="assets/images/technologies/xunit.png" alt="" /><span>xUnit</span></li>
               </ul>
               <div class="venture__foot">
-                <a class="btn btn--primary" href="https://www.stalltrack.site/" target="_blank" rel="noopener">
-                  Visit StallTrack
+                <a class="btn btn--primary" href="https://github.com/Clinttttt/klynt-domain" target="_blank" rel="noopener">
+                  Explore Klynt
                   <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
                 </a>
-                <span class="venture__cat">GovTech &middot; LGU Platform</span>
+                <span class="venture__cat">Developer Tools</span>
               </div>
             </div>
             <div class="venture__preview">
-              <a class="browser browser--link" href="https://www.stalltrack.site/" target="_blank" rel="noopener" aria-label="Visit StallTrack">
-                <div class="browser__bar"><span></span><span></span><span></span><em>stalltrack.site</em></div>
-                <img class="browser__shot" src="assets/images/ventures/stalltrack-web.jpg" alt="StallTrack web dashboard" loading="lazy" />
+              <a class="browser browser--link" href="https://github.com/Clinttttt/klynt-domain" target="_blank" rel="noopener" aria-label="Explore Klynt on GitHub">
+                <div class="browser__bar"><span></span><span></span><span></span><em>github.com/Clinttttt/klynt-domain</em></div>
+                <div class="klynt-cover">
+                  <img class="browser__shot" src="assets/images/ventures/klynt-banner.webp" alt="Your AI writes the code. Klynt sets the standard. Engineering standards for AI coding agents." width="2560" height="880" loading="lazy" />
+                </div>
               </a>
             </div>
           </article>
